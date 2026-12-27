@@ -168,6 +168,12 @@ Developer: ShrimpBrime™ · Warp9-Systems™
 
 
 
+## Related tools
+
+- [SB Stability Tracker](https://github.com/ShrimpBrime/Stability-Tracker) — Windows stability diagnostics, hardware telemetry, and frame-time analysis.
+- [R-Team OC](https://github.com/ShrimpBrime/R-Team-OC) — AMD Radeon tuning and live GPU telemetry on Windows.
+- [GPU Frequency Generator](https://github.com/ShrimpBrime/GPU-Frequency-Generator) — GPU frequency testing for tuning and validation.
+
 ## Support development
 
 If you find this tool useful, you can [make an optional donation via PayPal](https://paypal.me/ShrimpBrime) to support continued development across the ShrimpBrime app fleet.
