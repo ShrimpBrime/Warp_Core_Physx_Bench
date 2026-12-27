@@ -168,3 +168,6 @@ Developer: ShrimpBrime™ · Warp9-Systems™
 
 
 
+## Support development
+
+If you find this tool useful, you can [make an optional donation via PayPal](https://paypal.me/ShrimpBrime) to support continued development across the ShrimpBrime app fleet.
